@@ -1,0 +1,2 @@
+# Idle-Miner-tycoon
+Replication
